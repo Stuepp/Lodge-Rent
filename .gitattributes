@@ -1,0 +1,3 @@
+﻿# Exclude helper shell/PowerShell scripts from GitHub Linguist language stats
+*.ps1 linguist-detectable=false
+*.sh linguist-detectable=false
